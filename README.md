@@ -1,2 +1,2 @@
 # special-doodle
-Auther - PRia Chourasia
+Auther - Priya Chourasia
