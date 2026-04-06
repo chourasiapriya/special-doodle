@@ -1,3 +1,3 @@
 # special-doodle
-Auther - Priya Chourasia
+Auther - GITHUB COPILOT
 I have updated the Readme
